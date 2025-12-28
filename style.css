@@ -1,0 +1,107 @@
+* { box-sizing: border-box; font-family: "Segoe UI", system-ui, Arial, sans-serif; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #0f172a, #334155);
+  color: #e5e7eb;
+}
+
+.app {
+  width: min(380px, 92vw);
+  text-align: center;
+}
+
+h1 { margin: 0 0 14px; font-size: 26px; }
+
+.calc {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+}
+
+.display {
+  padding: 16px 14px;
+  text-align: right;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.previous {
+  min-height: 18px;
+  color: rgba(229,231,235,0.7);
+  font-size: 13px;
+  word-break: break-all;
+}
+
+.current {
+  font-size: 38px;
+  font-weight: 800;
+  word-break: break-all;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 14px;
+}
+
+.btn {
+  border: none;
+  border-radius: 14px;
+  padding: 14px 0;
+  font-size: 18px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.10);
+  color: #e5e7eb;
+  transition: transform 0.12s ease, background 0.12s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  background: rgba(255,255,255,0.16);
+}
+
+/* .util { background: rgba(148,163,184,0.18); }
+.op   { background: rgba(250,204,21,0.22); color: #0b1020; font-weight: 800; }
+.eq   { background: rgba(34,197,94,0.25); color: #0b1020; font-weight: 900; }
+
+.wide { grid-column: span 1; }
+
+.footer { margin-top: 10px; color: rgba(229,231,235,0.75); } */
+
+/* ============================= */
+/* Button Color Logic (Mapped)   */
+/* ============================= */
+
+.util,
+.op-primary{
+  background: rgba(253, 253, 150); /*PASTEL YELLOW */
+  color: #0b1020;
+  font-weight: 800;
+}
+
+.op-secondary{
+  background: rgba(255, 255, 0); /* YELLOW */
+  color: #0b1020;
+  font-weight: 800;
+}
+
+.util:hover,
+.op:hover {
+  background: rgba(250, 204, 21, 0.55);
+}
+
+.eq {
+  background: rgba(119, 221, 119); /* GREEN */
+  color: #0b1020;
+  font-weight: 900;
+}
+
+.eq:hover {
+  background: rgba(34, 197, 94, 0.65);
+}
